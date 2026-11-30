@@ -1,9 +1,9 @@
 # Goutham Babu Yerramada
 
 **Business Analyst I, Amazon, Seattle | Aspiring Data Scientist**
-**MS in Analytics, Statistical Modeling, Northeastern University**
+**MS in Data Analytics, Concentration in Statistical Modeling, Northeastern University**
 
-Seattle, WA | goutham.yerramada05@gmail.com | [LinkedIn](https://www.linkedin.com/in/gouye) | [GitHub](https://github.com/Goutam15)
+Seattle, WA | gouthamyerramada15@gmail.com | [LinkedIn](https://www.linkedin.com/in/gouye) | [GitHub](https://github.com/Goutam15)
 
 ## About
 
@@ -53,22 +53,22 @@ All project code lives in [Projects-](https://github.com/Goutam15/Projects-). St
 ## Experience
 
 **Business Analyst I, Amazon, Seattle** - Nov 2026 to Present
-Network Optimization
+Network Optimization - Analyze demand patterns, workload trends, and operational performance to support data-driven workforce and capacity planning. Develop forecasting and analytical approaches to evaluate staffing requirements, capacity gaps, and operational efficiency. Apply statistical analysis, root cause investigation, and scenario modeling to identify performance drivers and support strategic decisions. Leverage SQL, Python, Excel, and visualization tools to transform complex datasets into actionable insights. Background in machine learning, predictive modeling, statistical analysis, data automation, and optimization, with experience spanning GenAI model quality and business analytics.
 
 **AI and ML Data Associate II, Amazon, Boston** - May 2025 to Nov 2026
-Foundational model data collection and evaluation for Nova Operations in the AGI team. KPI frameworks, quality standards, root cause analysis, and SOPs adopted as org-wide standard across Hyderabad, London, and Seattle.
+Working on foundational model data collection and evaluation for Nova Operations within Amazon's AGI team, partnering with applied scientists, language engineers and cross-functional stakeholders to improve AI model training data quality across text, audio and image workflows. I conduct root cause analysis across large-scale datasets, develop KPI frameworks and build quality standards that drive measurable operational improvements. Key highlights include identifying 3 systemic defect patterns across a globally distributed team that improved contributor accuracy from 92 percent to 99 percent within one week, delivering a new operational workflow at 97 percent accuracy under a 3-week non-negotiable deadline and designing a standardized transcription convention for the Pulsar workflow that improved model accuracy to 96 percent and reduced average handling time by 49 percent. The quality documentation and SOPs I built were adopted as the org-wide standard across Hyderabad, London and Seattle.
 
 **Data Analyst I, Webdizer, India** - Jul 2022 to Jun 2023
 Data analytics and BI for banking and retail clients. ETL automation with AWS Glue and PySpark, root cause investigation, customer segmentation with RFM and clustering.
 
 ## Education
 
-**Northeastern University** - MS in Analytics, Statistical Modeling, Sep 2023 to Apr 2025
+**Northeastern University** - MS in Data Analytics, Concentration in Statistical Modeling, Sep 2023 to Apr 2025
 Coursework: Statistical Analysis, Machine Learning, Business Intelligence, Risk Analysis, Forecasting Models, Data Mining, Process Optimization
 
 ## Contact
 
-- Email: goutham.yerramada05@gmail.com
+- Email: gouthamyerramada15@gmail.com
 - LinkedIn: https://www.linkedin.com/in/gouye
 - GitHub: https://github.com/Goutam15
 - Location: Seattle, WA, United States
