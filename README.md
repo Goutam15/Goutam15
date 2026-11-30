@@ -7,7 +7,7 @@ Seattle, WA | gouthamyerramada15@gmail.com | [LinkedIn](https://www.linkedin.com
 
 ## About
 
-I am currently a Business Analyst I at Amazon in Seattle, working in NSP, Network Strategy Optimization. My goal is to become a Data Scientist at Amazon. I build machine learning models end to end and turn them into decisions: 93% churn prediction accuracy, $150K in freight savings identified through optimization, and reporting pipelines cut from 2 hours to 15 minutes.
+I am currently a Business Analyst I at Amazon in Seattle, working in NSP Network Strategy Optimization. I build machine learning models end to end and turn them into decisions: 93% churn prediction accuracy, $150K in freight savings identified through optimization, and reporting pipelines cut from 2 hours to 15 minutes.
 
 I work across the full data loop: framing a business problem, building and validating a model, and shipping a result that a team can use. My background is in statistical modeling, machine learning, SQL, Python, and AWS data pipelines, with hands-on work on LLM data quality, KPI frameworks, and Power BI dashboards.
 
@@ -16,9 +16,9 @@ Previously, I was an ML Data Associate II at Amazon in Boston, working on founda
 ## Results
 
 - Lifted contributor accuracy from 92 percent to 99 percent within one week by finding 3 systemic defect patterns
-- Delivered a new operational workflow at 97 percent accuracy under a 3-week deadline
+- Delivered a new operational workflow at 97 percent accuracy within 3 weeks
 - Improved Pulsar workflow model accuracy to 96 percent and cut average handling time by 49 percent
-- Identified about 150,000 dollars in annual freight savings on a 1.5 million dollar budget, a 10 percent cost cut across 20 U.S. nodes, in the Allagash Brewing supply chain project
+- Identified about 150,000 dollars in annual freight savings on a 1.5 million budget, a 10 percent cost cut across 20 U.S. nodes, in the Allagash Brewing supply chain project
 - Built a customer churn prediction model at 93 percent accuracy in Python, with a BI dashboard for business actions
 - Cut loan application abandonment by 25 percent within one month after a root cause investigation across about 50,000 records
 - Cut recurring reporting time from 2 hours to 15 minutes and manual effort by 90 percent with SQL, Python, and ETL automation
